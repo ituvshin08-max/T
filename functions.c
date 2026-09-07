@@ -62,7 +62,7 @@ int make_set(int A[], int n, int B[])
         for(i = 0; i < n; i++){
                 m = 0;
                 for(j = 0; j < k; j++){
-                        if(A[i] != B[j]){
+                        if(A[i] == B[j]){
                                 m = 1;
                                 break;
                         }
@@ -77,12 +77,22 @@ int make_set(int A[], int n, int B[])
 
 int union_set(int A[], int n, int B[], int m)
 {
-        // Энд функцыг хэрэгжүүл        
+       int i;
+    for (i = 0; i < m; i++){
+        if (find(A, n, B[i]) == -1){
+            A[n] = B[i];
+            n++;
+        }
+    }
+    return n;
 }
 
 int intersection_set(int A[], int n, int B[], int m, int C[])
 {
-        // Энд функцыг хэрэгжүүл
+        int i;
+        for(i = 0; i < n; i++) {
+                
+        }        
         
 }
 
