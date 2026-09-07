@@ -17,28 +17,63 @@ void print(int A[], int n)
 
 int max(int A[], int n)
 {
-        // Энд функцыг хэрэгжүүл
+        int max, i;
+        max = A[0];
+        for(i = 0; i < n; i++){
+                if(max > A[i])
+                        max = A[i];
+        }
+        return max; 
 }
 
 int min(int A[], int n)
 {
-        // Энд функцыг хэрэгжүүл        
+        int min, i;
+        min = A[0];
+         for(i = 1; i < n; i++){
+                if(max > A[i])
+                        min = A[i];
+        }
+        return min; 
+}
+        
 }
 
 void copy(int A[], int n, int B[])
 {
-        // Энд функцыг хэрэгжүүл        
+        int i;
+        for(i = 0; i < n; i++){
+                A[i] = B[i];
+        }  
 }
 
 int find(int A[], int n, int x)
 {
-        // Энд функцыг хэрэгжүүл        
+        for(i = 0; i < n; i++){
+                if(A[i] == x)
+                        return i;
+        }
+        return -1;
 }
 
 int make_set(int A[], int n, int B[])
 {
-        // Энд функцыг хэрэгжүүл        
-}
+        int i, j, m, k = 0;
+        for(i = 0; i < n; i++){
+                m = 0;
+                for(j = 0; j < k; j++){
+                        if(A[i] != B[j]){
+                                m = 1;
+                                break;
+                        }
+                     }        
+                 if(m == 0){
+                      B[k] = A[i];
+                         k++;
+                        }
+                }
+        return k;
+        }
 
 int union_set(int A[], int n, int B[], int m)
 {
