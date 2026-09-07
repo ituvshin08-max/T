@@ -89,9 +89,12 @@ int union_set(int A[], int n, int B[], int m)
 
 int intersection_set(int A[], int n, int B[], int m, int C[])
 {
-        int i;
+        int i, k = 0;
         for(i = 0; i < n; i++) {
-                
+                if(find(A ,n ,B[i] = -1)){
+                        C[k] = B[i];
+                         k++;
+                }
         }        
         
 }
